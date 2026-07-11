@@ -4,7 +4,7 @@ Plateforme d'entraînement DevOps par scénarios : mise en situation, choix mult
 
 ## Statut
 
-🚧 En construction — MVP en cours de développement
+🚧 En construction : MVP en cours de développement
 
 ## Concept
 
