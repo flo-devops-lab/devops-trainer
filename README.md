@@ -8,7 +8,7 @@ Plateforme d'entraînement DevOps par scénarios : mise en situation, choix mult
 
 ## Concept
 
-L'utilisateur choisit un scénario (incident de production, panne réseau, dérive de coûts...), répond à une série de questions à choix multiples, et reçoit une explication pour chaque réponse. L'objectif : s'entraîner au diagnostic DevOps par la pratique, pas la théorie.
+L'utilisateur est confronté à un scénario (incident de production, panne réseau, dérive de coûts...), répond à une série de questions à choix multiples, et reçoit une explication pour chaque réponse. L'objectif : s'entraîner au diagnostic DevOps par la mise en situation théorique.
 
 ## Stack prévue
 
